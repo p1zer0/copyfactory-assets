@@ -1,0 +1,13 @@
+{
+  "name": "Wojak",
+  "symbol": "WOJAK",
+  "description": "Fresh launch: Wojak ($WOJAK) — numbered gold, prime energy. Community coin on Solana, organic holder distribution. NFA.",
+  "image": "https://raw.githubusercontent.com/p1zer0/copyfactory-assets/main/own-wojak-20261215/logo.svg",
+  "external_url": "https://github.com/p1zer0/copyfactory-assets",
+  "properties": {
+    "category": "image",
+    "creator": {
+      "address": "2JrBEt63XLwFfcj5CcuBPTxpX3SEGpE7oNDBAft26Whf"
+    }
+  }
+}
