@@ -1,0 +1,1 @@
+copy-factory assets
