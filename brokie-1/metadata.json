@@ -1,0 +1,15 @@
+{
+  "name": "Brokie",
+  "symbol": "BROKIE",
+  "description": "Every degen knows the feeling. BROKIE — the meme for everyone who believed in green candles.",
+  "image": "https://raw.githubusercontent.com/p1zer0/copyfactory-assets/main/brokie-1/logo.png",
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/p1zer0/copyfactory-assets/main/brokie-1/logo.png",
+        "type": "image/png"
+      }
+    ]
+  },
+  "external_url": "https://github.com/p1zer0/copyfactory-assets"
+}
